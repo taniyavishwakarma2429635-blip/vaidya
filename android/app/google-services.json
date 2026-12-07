@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1088982244733",
+    "project_id": "vaidya-app-20cbe",
+    "storage_bucket": "vaidya-app-20cbe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088982244733:android:1e9a94533e65264f57c014",
+        "android_client_info": {
+          "package_name": "com.example.vaidya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC84SMOx8ORkaXqg3M48rP0fVFuynMoEn8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
